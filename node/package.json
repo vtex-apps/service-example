@@ -47,6 +47,7 @@
     "ws": "5.2.8"
   },
   "scripts": {
+    "postinstall": "node ../scripts/patch-uuid-v4.js",
     "lint": "tsc --noEmit --pretty"
   },
   "version": "0.3.0"

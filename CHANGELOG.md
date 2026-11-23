@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 - Pin vulnerable transitive dependencies from VSC-1411174 so the template lockfiles resolve patched versions.
 
+### Fixed
+
+- Restore the `uuid/v4` entrypoint on uuid 11.1.1 so deep imports keep working.
+
 ## [0.3.0] - 2024-10-23
 
 ### Changed
