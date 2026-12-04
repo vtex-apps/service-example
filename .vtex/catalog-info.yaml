@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: service-example
+  annotations:
+    github.com/project-slug: vtex-apps/service-example
+spec:
+  type: other
+  lifecycle: unknown
+  owner: te-0029
